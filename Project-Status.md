@@ -6,7 +6,7 @@
 
 ## Phase 1
 
-* Replace placeholder graphics with CC0/Public Domain images that represent the same object as the original WAD file. - **Started (but not committed)**  
+* Replace placeholder graphics from halflife.wad with CC0/Public Domain images that represent the same object as the original WAD file. - **Started (but not committed)**  
 
 ## Phase 2
 
