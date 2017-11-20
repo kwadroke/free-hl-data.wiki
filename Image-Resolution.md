@@ -1,1 +1,0 @@
-See [fileinfo.txt](https://github.com/kwadroke/free-hl-data/blob/c0d73183f4158650518a5bb07529fcaa45a69a12/valve/halflife.wad/fileinfo.txt) for filenames with their original resolution from the Valve halflife.wad
