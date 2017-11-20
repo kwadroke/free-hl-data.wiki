@@ -1,0 +1,1 @@
+Currently recommend using Wally to create WAD files until a new editor is found.
