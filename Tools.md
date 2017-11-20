@@ -1,3 +1,5 @@
+# Recommended Tools for Asset Creation
+
 ## Graphic Editing
 * _[The Gimp](http://gimp.org)_
 
