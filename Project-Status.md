@@ -13,7 +13,7 @@
 ## Phase 2 - Work in Progress
 
 * Add replacement files for Counter Strike 1.5 from the Linux tarball that are missing from the official CS 1.5 .EXE install file. - **Started (but not committed)**
-  - Create _spraylogos.wad_/_logos_ - **100% Complete (To be Committed)**
+  - Create _spraylogos.wad_ (aka _logos_) - **100% Complete (To be Committed)**
   - Create replacement WAV files so that _pak0.pak_ is not needed - **Not Started**
   - Create replacements for _gfx_ folder in _cstrike_ directory - **Started (but not committed)**  
 
